@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Admin Login</h2>
+
+    <input type="email" id="email" placeholder="Enter Email"><br>
+    <input type="password" id="password" placeholder="Enter Password"><br>
+
+    <button onclick="login()">Login</button>
+
+    <p id="error"></p>
+</div>
+
+<script>
+function login(){
+    var email = document.getElementById("email").value;
+    var password = document.getElementById("password").value;
+
+    if(email == "harrisondavaji35@gmail.com" && password == "Mumias@35"){
+        window.location.href = "admin.html";
+    }else{
+        document.getElementById("error").innerHTML = "Wrong login details";
+    }
+}
+</script>
+
+</body>
+</html>

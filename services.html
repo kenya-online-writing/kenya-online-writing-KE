@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services - Kenya Online Writers</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function openJob(service) {
+            alert("You selected: " + service + 
+            "\n\nTo start this job you must activate your account by paying Ksh 1500.");
+
+            window.location.href = "login.html";
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Available Online Jobs</h1>
+</header>
+
+<div class="services">
+
+<div class="card" onclick="openJob('Transcription Job')">
+    <h2>Transcription</h2>
+    <p>Convert audio to text and get paid.</p>
+</div>
+
+<div class="card" onclick="openJob('Typing Job')">
+    <h2>Typing Jobs</h2>
+    <p>Type simple documents and earn daily.</p>
+</div>
+
+<div class="card" onclick="openJob('Captcha Entry')">
+    <h2>Captcha Entry</h2>
+    <p>Enter captcha codes and earn online.</p>
+</div>
+
+<div class="card" onclick="openJob('Article Writing')">
+    <h2>Article Writing</h2>
+    <p>Write simple articles and get paid weekly.</p>
+</div>
+
+</div>
+
+</body>
+</html>
